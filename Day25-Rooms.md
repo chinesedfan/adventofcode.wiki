@@ -1,0 +1,3 @@
+- green room, which has an item
+- orange room, which has an item but can't be taken
+- blue room, the final presure-sensitive floor
